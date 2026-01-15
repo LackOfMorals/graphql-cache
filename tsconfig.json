@@ -1,0 +1,4 @@
+{
+    "files": [],
+    "references": [{ "path": "./packages/graphql/tsconfig.json" }, { "path": "./packages/introspector/tsconfig.json" }]
+}

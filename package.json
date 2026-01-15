@@ -1,0 +1,53 @@
+{
+    "name": "neo4j-graphql",
+    "author": "Neo4j Inc.",
+    "license": "Apache-2.0",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/neo4j/graphql.git"
+    },
+    "private": true,
+    "workspaces": [
+        "packages/*",
+        "packages/graphql/tests/performance/server",
+        "examples/neo-place",
+        "examples/subscriptions/*"
+    ],
+    "scripts": {
+        "build": "tsc --build tsconfig.production.json",
+        "lint": "eslint --cache .",
+        "test": "jest",
+        "test-docker": "docker-compose up --build --abort-on-container-exit",
+        "changeset-version": "changeset version --since $BRANCH && yarn",
+        "release-dev": "yarn build && changeset publish",
+        "release-lts": "yarn build && changeset publish --tag lts",
+        "release-previous": "yarn build && changeset publish --tag previous"
+    },
+    "devDependencies": {
+        "@tsconfig/node24": "24.0.3",
+        "@typescript-eslint/eslint-plugin": "8.52.0",
+        "@typescript-eslint/parser": "8.52.0",
+        "concurrently": "9.2.1",
+        "dotenv": "17.2.3",
+        "eslint": "8.57.1",
+        "eslint-config-prettier": "10.1.8",
+        "eslint-formatter-summary": "2.0.2",
+        "eslint-import-resolver-typescript": "4.4.4",
+        "eslint-plugin-eslint-comments": "3.2.0",
+        "eslint-plugin-import": "2.32.0",
+        "eslint-plugin-jest": "29.12.1",
+        "graphql": "16.12.0",
+        "jest": "30.2.0",
+        "neo4j-driver": "6.0.1",
+        "prettier": "3.7.4",
+        "prettier-2": "npm:prettier@2.8.8",
+        "set-tz": "0.2.0",
+        "ts-jest": "29.4.6",
+        "typescript": "5.9.3"
+    },
+    "packageManager": "yarn@4.12.0",
+    "dependencies": {
+        "@changesets/changelog-github": "0.5.2",
+        "@changesets/cli": "2.29.8"
+    }
+}

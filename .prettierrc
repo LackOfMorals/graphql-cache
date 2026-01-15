@@ -1,0 +1,14 @@
+{
+    "endOfLine": "auto",
+    "tabWidth": 4,
+    "printWidth": 120,
+    "overrides": [
+        {
+            "files": ["*.yaml", "*.yml"],
+            "options": {
+                "tabWidth": 2
+            }
+        }
+    ],
+    "trailingComma": "es5"
+}

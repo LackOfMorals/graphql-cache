@@ -1,0 +1,41 @@
+{
+    "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+    "extends": ["config:best-practices"],
+    "baseBranchPatterns": ["dev", "lts"],
+    "rebaseWhen": "auto",
+    "automerge": true,
+    "major": {
+        "automerge": false
+    },
+    "timezone": "Europe/London",
+    "schedule": ["after 10pm every weekday", "before 5am every weekday", "every weekend"],
+    "ignorePaths": [
+        "**/node_modules/**",
+        "**/bower_components/**",
+        "**/vendor/**",
+        "**/__tests__/**",
+        "**/test/**",
+        "**/tests/**",
+        "**/__fixtures__/**"
+    ],
+    "ignoreDeps": ["neo4j"],
+    "separateMajorMinor": true,
+    "minimumReleaseAge": "3 days",
+    "packageRules": [
+        {
+            "matchUpdateTypes": ["major"],
+            "groupName": null,
+            "automerge": false
+        },
+        {
+            "matchUpdateTypes": ["minor", "patch"],
+            "groupName": "minor-and-patch",
+            "automerge": true
+        },
+        {
+            "matchFileNames": ["packages/package-tests/graphql-15/package.json"],
+            "allowedVersions": "15",
+            "matchPackageNames": ["/graphql/"]
+        }
+    ]
+}
