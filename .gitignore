@@ -99,3 +99,6 @@ performance.json
 .history
 
 package-lock.json
+
+# GraphQL cache testing
+.perf-memory-cache
