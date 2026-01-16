@@ -2,6 +2,11 @@
 
 This is a look into the impact of adding a cache that contains the result of processing the GraphQL type definitions.   The cache is used on subsequent executions.  This avoids the overhead of doing that each and every time the Neo4j GraphQL library is started. 
 
+This is a so called _vibe_ coded effort - it's an experiment rather than something that would be put into production.  Given that and my JS / TS is basic , it's at a level that enables me  to read and understand , akin to being able to read a book but someway off being an author, using Claude / Gemini made sense.
+
+
+
+
 ## A conversation with Claude
 
 
@@ -77,3 +82,4 @@ Yes, there's an improvement but not as large as Claude / Gemini suggested .  Alt
 
 
 To be continued.. 
+
