@@ -102,3 +102,6 @@ package-lock.json
 
 # GraphQL cache testing
 .perf-memory-cache
+.neo4j-graphql-cache
+.perf-test-cache
+
