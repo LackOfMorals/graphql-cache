@@ -8,7 +8,7 @@
         "test:pm2": "yarn build && fedtest pm2 --endpoint http://localhost:4001 --config subgraph.config.js"
     },
     "dependencies": {
-        "@apollo/server": "^5.0.0",
+        "@apollo/server": "^5.4.0",
         "@graphql-tools/wrap": "^11.0.0",
         "@neo4j/graphql": "^7.4.1",
         "graphql": "16.12.0",
